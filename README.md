@@ -4,6 +4,16 @@
 
  Package recipes for Kedi Linux, an OpenRC-based fork of Pisi Linux. This repository only includes packages that have been added and/or modified from Pisi Linux, and the binary repository contains a mirror of stable2.pisilinux.org. You can view Pisi GNU/Linux's repositories for package recipies at https://github.com/pisilinux/main and https://github.com/pisilinux/core
 
+## Mandrusian repo (ZuiWM)
+
+```sh
+sudo pisi add-repo zui https://kedi.repo.mandrusia.tech/pisi-index.xml.xz
+sudo pisi install zuiwm
+startzui
+```
+
+`zui` is just the local name for the repo, pick any. This repo is not signed yet.
+
 # Kedi GNU/Linux Nedir? What is Kedi GNU/Linux?
 
 Kedi GNU/Linux, OpenRC üzerine kurulu bir Pisi GNU/Linux çatalıdır. Basit bir PID 1 sunar; LXQt masaüstüyle eski ve düşük donanımlı bilgisayarları hedefler.
