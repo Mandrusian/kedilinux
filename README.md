@@ -7,12 +7,12 @@
 ## Mandrusian repo (ZuiWM)
 
 ```sh
-sudo pisi add-repo zui https://kedi.repo.mandrusia.tech/pisi-index.xml.xz
+sudo pisi add-repo kedi-testing https://kedi.repo.mandrusia.tech/pisi-index.xml.xz
 sudo pisi install zuiwm
 startzui
 ```
 
-`zui` is just the local name for the repo, pick any. This repo is not signed yet.
+This is a testing (alpha) repo with extra packages on top of the official `kedi` repo. It is not signed yet.
 
 # Kedi GNU/Linux Nedir? What is Kedi GNU/Linux?
 
