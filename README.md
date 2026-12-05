@@ -1,10 +1,11 @@
 ## Kedi testing repo
 
 ```sh
+curl -s https://kedi.repo.mandrusia.tech/kedi-testing.asc | sudo gpg --import
 sudo pisi add-repo kedi-testing https://kedi.repo.mandrusia.tech/pisi-index.xml.xz
 ```
 
-Testing (alpha) packages on top of the official `kedi` repo. Not signed yet.
+Testing (alpha) packages on top of the official `kedi` repo. Signed, key `26F1 618E 90DC 0113 3A64 F99C 4BD6 77F1 FFFD 2031`.
 
 ![Kedi GNU/Linux](static/kedi-logo-white.png)
 
