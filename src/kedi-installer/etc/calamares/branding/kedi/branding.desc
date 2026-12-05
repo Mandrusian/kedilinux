@@ -123,11 +123,11 @@ navigation: widget
 strings:
     productName:         Kedi GNU/Linux
     shortProductName:    Kedi
-    version:             2026.11.15
-    shortVersion:        2026.11.15
-    versionedName:       Kedi GNU/Linux 2026.11.15
-    shortVersionedName:  Kedi GNU/Linux 2026.11.15
-    bootloaderEntryName: Kedi GNU/Linux
+    version:             1.0.1
+    shortVersion:        1.0.1
+    versionedName:       Kedi GNU/Linux 1.0.1
+    shortVersionedName:  Kedi GNU/Linux 1.0.1
+    bootloaderEntryName: Kedi
     productUrl:          https://kedilinux.org/
     supportUrl:          https://kedilinux.org/wiki
     knownIssuesUrl:      https://github.com/kedilinux/kedilinux/issues

@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PISI SYSTEM "https://www.pisilinux.org/projeler/pisi/pisi-spec.dtd">
+<PISI>
+    <Source>
+        <Name>gdm-openrc</Name>
+        <Homepage>https://github.com/GNOME/gdm</Homepage>
+        <Packager>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Packager>
+        <License>GPLv2</License>
+        <IsA>service</IsA>
+        <Summary>Artix Linux init.d script for OpenRC</Summary>
+        <Description>Init.d script required to launch the gdm display manager for OpenRC</Description>
+        <Archive sha1sum="8012103f4716e357cc48c05db9e88dece4b8c510" type="binary">https://repo.kedilinux.org/init.d/gdm</Archive>
+    </Source>
+    <Package>
+        <Name>gdm-openrc</Name>
+        <RuntimeDependencies>
+            <Dependency>gdm</Dependency>
+            <Dependency>openrc</Dependency>
+        </RuntimeDependencies>
+        <Files>
+            <Path fileType="config">/etc/init.d</Path>
+        </Files>
+    </Package>
+    <History>
+        <Update release="1">
+            <Date>2026-11-26</Date>
+            <Version>49.2</Version>
+            <Comment>First release, for Kedi Linux</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+    </History>
+</PISI>
