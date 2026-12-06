@@ -13,7 +13,7 @@
         <PartOf>x11.misc</PartOf>
         <Summary>ZuiWM, a light and modern X11 window manager</Summary>
         <Description>ZuiWM is a minimalist X11 window manager with a panel, app menu, system tray and notifications, written in Rust without GTK or Qt. Start it from a text console with startzui.</Description>
-        <Archive sha1sum="19213d2f109d68eef7711b22472efc3275fb6409" type="targz">https://kedi.repo.mandrusia.tech/src/zuiwm-0.2.1.tar.gz</Archive>
+        <Archive sha1sum="17bc5ab6e916cbdbafcc582d5bfcac2c0cc337ad" type="targz">https://kedi.repo.mandrusia.tech/src/zuiwm-0.2.3.tar.gz</Archive>
         <BuildDependencies>
             <Dependency>rust</Dependency>
         </BuildDependencies>
@@ -39,6 +39,20 @@
     </Package>
 
     <History>
+        <Update release="5">
+            <Date>2026-12-06</Date>
+            <Version>0.2.3</Version>
+            <Comment>Top bar, compact floating dock, right-click menus, all-corner rounding, hover polish.</Comment>
+            <Name>Xavi</Name>
+            <Email>x10zxc13@gmail.com</Email>
+        </Update>
+        <Update release="4">
+            <Date>2026-12-05</Date>
+            <Version>0.2.2</Version>
+            <Comment>Floating bar, right-click menus on desktop and dock, round window buttons, Applications grid menu.</Comment>
+            <Name>Xavi</Name>
+            <Email>x10zxc13@gmail.com</Email>
+        </Update>
         <Update release="3">
             <Date>2026-12-05</Date>
             <Version>0.2.1</Version>
